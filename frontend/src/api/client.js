@@ -4,7 +4,7 @@ import { demoClient } from './demoData'
 const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true'
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_URL || '/api',
   headers: { 'Content-Type': 'application/json' }
 })
 
