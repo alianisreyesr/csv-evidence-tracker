@@ -27,9 +27,16 @@
 
 ## Portfolio preview
 
-| Validation dashboard | Requirements traceability matrix |
-|---|---|
-| ![Synthetic validation evidence dashboard](docs/assets/dashboard.png) | ![Synthetic requirements traceability matrix](docs/assets/rtm.png) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><b>Validation dashboard</b></td>
+    <td width="50%" align="center"><b>Requirements traceability matrix</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/dashboard.png" alt="Synthetic validation evidence dashboard" /></td>
+    <td width="50%"><img src="docs/assets/rtm.png" alt="Synthetic requirements traceability matrix" /></td>
+  </tr>
+</table>
 
 See the [case study](docs/CASE_STUDY.md) for the business problem, users, decisions, evidence, and production boundary.
 
