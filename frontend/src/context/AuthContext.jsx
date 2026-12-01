@@ -14,18 +14,21 @@
  * is discarded when the browser tab is closed (portfolio-appropriate scope).
  */
 import { createContext, useContext, useState, useEffect, useCallback } from 'react'
+import { DEMO_USER } from '../api/demoData'
 
 const AuthContext = createContext(null)
 
 const API_BASE = '/api'
+const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true'
 
 export function AuthProvider({ children }) {
-  const [token, setToken] = useState(null)
-  const [user, setUser] = useState(null)
-  const [isLoading, setIsLoading] = useState(true)
+  const [token, setToken] = useState(() => (DEMO_MODE ? 'demo-token' : null))
+  const [user, setUser] = useState(() => (DEMO_MODE ? DEMO_USER : null))
+  const [isLoading, setIsLoading] = useState(!DEMO_MODE)
 
   // Restore session from sessionStorage on mount
   useEffect(() => {
+    if (DEMO_MODE) return
     const stored = sessionStorage.getItem('csv_token')
     if (stored) {
       setToken(stored)
