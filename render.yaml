@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: csv-evidence-tracker-api
+    runtime: python
+    region: oregon
+    plan: free
+    branch: main
+
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+    healthCheckPath: /health
+
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: ENVIRONMENT
+        value: production
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "https://csv-evidence-tracker.vercel.app"

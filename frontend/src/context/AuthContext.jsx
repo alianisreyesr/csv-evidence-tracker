@@ -18,7 +18,7 @@ import { DEMO_USER } from '../api/demoData'
 
 const AuthContext = createContext(null)
 
-const API_BASE = '/api'
+const API_BASE = import.meta.env.VITE_API_URL || '/api'
 const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true'
 
 export function AuthProvider({ children }) {
