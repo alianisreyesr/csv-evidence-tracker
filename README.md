@@ -4,6 +4,8 @@
 
 [![CI](https://github.com/alianisreyesr/csv-evidence-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/alianisreyesr/csv-evidence-tracker/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/csv-evidence-tracker/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/csv-evidence-tracker/actions/workflows/codeql.yml)
+[![Release](https://img.shields.io/badge/Release-v1.1.0-2E7D32?style=flat)](https://github.com/alianisreyesr/csv-evidence-tracker/releases/tag/v1.1.0)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284c7?style=flat&logo=githubpages&logoColor=white)](https://alianisreyesr.github.io/csv-evidence-tracker/)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
 ![API](https://img.shields.io/badge/API-v1.3.0-009688?style=flat&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-Vite-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -15,7 +17,7 @@
 
 *Requirements-to-test traceability, IQ/OQ/PQ evidence and audit trail for Computer System Validation — full-stack prototype (synthetic data).*
 
-[Screenshots](#portfolio-preview) · [Quick Start](#quick-start) · [Demo flow](#demo-flow) · [Case study](docs/CASE_STUDY.md) · [Demo guide](docs/PORTFOLIO_DEMO.md) · [Architecture](docs/architecture.md) · [Validation Boundary](docs/VALIDATION_BOUNDARY.md) · [Data Integrity Controls](docs/data-integrity-controls.md)
+[**Live Demo**](https://alianisreyesr.github.io/csv-evidence-tracker/) · [Screenshots](#portfolio-preview) · [Quick Start](#quick-start) · [Demo flow](#demo-flow) · [Case study](docs/CASE_STUDY.md) · [Architecture](docs/architecture.md) · [Data Integrity Controls](docs/data-integrity-controls.md)
 
 </div>
 
