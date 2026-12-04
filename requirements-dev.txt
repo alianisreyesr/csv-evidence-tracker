@@ -7,9 +7,9 @@ pytest==9.2.0
 pytest-asyncio==1.5.0
 httpx==0.28.1          # async test client for FastAPI
 pytest-cov==7.1.0      # coverage reporting
-coverage[toml]==7.17.3
+coverage[toml]==7.17.5
 
 # Linting / typing / dependency audit
-ruff==0.17.5
+ruff==0.17.6
 mypy==2.4.1
 pip-audit==2.10.1
